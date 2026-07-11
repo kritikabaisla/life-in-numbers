@@ -51,6 +51,7 @@ A short, warm message tailored to your age (or age decade), plus a "did you know
 
 ## 📁 Project structure
 life-in-numbers/
+
 |__life_clock.py
 
 ├── app.py              # Main Streamlit app — all logic and UI
